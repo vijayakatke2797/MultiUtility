@@ -1,0 +1,93 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+@layer base {
+  :root {
+    --background: 0 0% 99%;
+    --foreground: 220 20% 14%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 220 20% 14%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 220 20% 14%;
+
+    --primary: 160 84% 39%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 160 20% 96%;
+    --secondary-foreground: 160 30% 14%;
+
+    --muted: 160 14% 96%;
+    --muted-foreground: 160 10% 46%;
+
+    --accent: 160 70% 95%;
+    --accent-foreground: 160 84% 30%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 160 13% 91%;
+    --input: 160 13% 91%;
+    --ring: 160 84% 39%;
+
+    --radius: 0.75rem;
+
+    --sidebar-background: 0 0% 100%;
+    --sidebar-foreground: 160 10% 40%;
+    --sidebar-primary: 160 84% 39%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 160 70% 95%;
+    --sidebar-accent-foreground: 160 84% 30%;
+    --sidebar-border: 160 13% 93%;
+    --sidebar-ring: 160 84% 39%;
+
+    /* Custom tokens */
+    --tool-merge: 210 80% 55%;
+    --tool-split: 25 95% 55%;
+    --tool-numbers: 145 60% 42%;
+    --tool-compress: 270 60% 55%;
+    --tool-rotate: 190 80% 45%;
+    --tool-watermark: 340 75% 55%;
+    --tool-protect: 45 90% 50%;
+    --tool-unlock: 200 70% 50%;
+
+    --gradient-hero: linear-gradient(135deg, hsl(160 84% 39%), hsl(160 84% 29%));
+    --shadow-card: 0 1px 3px 0 rgb(0 0 0 / 0.06), 0 1px 2px -1px rgb(0 0 0 / 0.06);
+    --shadow-card-hover: 0 10px 25px -5px rgb(0 0 0 / 0.08), 0 8px 10px -6px rgb(0 0 0 / 0.04);
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+    font-family: 'Inter', system-ui, sans-serif;
+  }
+}
+
+@layer components {
+  .tool-card {
+    @apply bg-card rounded-xl border p-6 cursor-pointer transition-all duration-300;
+    box-shadow: var(--shadow-card);
+  }
+  .tool-card:hover {
+    box-shadow: var(--shadow-card-hover);
+    @apply -translate-y-1;
+  }
+
+  .dropzone {
+    @apply border-2 border-dashed rounded-2xl p-12 text-center transition-colors duration-200;
+    @apply border-muted-foreground/30 hover:border-primary/50 hover:bg-accent/50;
+  }
+  .dropzone.active {
+    @apply border-primary bg-accent;
+  }
+}
