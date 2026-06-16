@@ -1,7 +1,5 @@
 # MultiUtility4U — Free Online PDF & Utility Tools
 
-![MultiUtility4U Logo](public/brand_logo.png)
-
 MultiUtility4U is a comprehensive suite of free online PDF and utility tools designed to work 100% in your browser. Your files never leave your device, ensuring maximum privacy and security.
 
 ## 🚀 Key Features
